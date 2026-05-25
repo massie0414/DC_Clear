@@ -10,11 +10,11 @@ int main(int argc, char **argv)
     // PVR 初期化
     glKosInit();
 
+    // 背景色設定 (R, G, B, A)
+    glClearColor(0.0f, 0.0f, 1.0f, 1.0f);
+
     while (1)
     {
-        // 背景色設定 (R, G, B, A)
-        glClearColor(0.0f, 0.0f, 1.0f, 1.0f);
-
         // 画面クリア
         glClear(GL_COLOR_BUFFER_BIT);
 
